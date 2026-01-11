@@ -1,0 +1,33 @@
+[project]
+name = "sopel-ntfy"
+version = "0.1.0"
+authors = [
+  { name="ialokin", email="oss@ialokin.no" },
+]
+maintainers = [
+  { name="ialokin", email="oss@ialokin.no" },
+]
+description = "Post NTFY.sh notifications to one or more IRC channels using Sopel IRC Bots"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICENSE*"]
+
+keywords = [
+  "sopel",
+  "plugin",
+  "bot",
+  "irc",
+  "ntfy",
+]
+
+[project.urls]
+Homepage = "https://github.com/ialokin/sopel-ntfy"
+Issues = "https://github.com/ialokin/sopel-ntfy/issues"
+
+[project.entry_points."sopel.plugins"]
+ntfy = "sopel_ntfy.plugin"
